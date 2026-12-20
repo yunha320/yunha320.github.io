@@ -33,7 +33,7 @@
   photo.addEventListener('error', () => { photo.hidden = true; placeholder.hidden = false; });
   // The profile source is intentionally absent until the owner supplies a photograph.
   // Uncomment the following line after adding the picture to profile.jpg.
-  // photo.src = 'profile.jpg';
+  photo.src = 'Profile.jpg';
 })();
 
 
